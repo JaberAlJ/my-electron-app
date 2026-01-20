@@ -1,0 +1,15 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.0",
+  "description": "Building my first app with ElectronJS.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jaber Al Jabri",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^40.0.0"
+  }
+}
